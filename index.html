@@ -20,7 +20,7 @@
 <link rel="preload" href="bf-pretendard.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="preload" href="bf-cinzel.woff2" as="font" type="font/woff2" crossorigin />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BeautySalon","name":"포미뷰티","alternateName":"Beauty For Me","url":"https://beautyforme-sample.lgt3232.workers.dev/","image":"https://beautyforme-sample.lgt3232.workers.dev/og-bf.jpg","telephone":"+82-507-1472-6067","address":{"@type":"PostalAddress","streetAddress":"풍금로 18-1 2층","addressLocality":"서구","addressRegion":"광주","addressCountry":"KR"},"sameAs":["https://www.instagram.com/_beauty.forme/","https://m.place.naver.com/place/1250166004/home","https://blog.naver.com/dnltjs4gml","https://pf.kakao.com/_tZyib"]}
+{"@context":"https://schema.org","@type":"BeautySalon","name":"포미뷰티","alternateName":"Beauty For Me","url":"https://beautyforme-sample.lgt3232.workers.dev/","image":"https://beautyforme-sample.lgt3232.workers.dev/og-bf.jpg","telephone":"+82-507-1472-6067","address":{"@type":"PostalAddress","streetAddress":"풍금로 18-1 2층","addressLocality":"서구","addressRegion":"광주","addressCountry":"KR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Thursday","Friday"],"opens":"10:00","closes":"21:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"09:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"09:00","closes":"12:00"}],"sameAs":["https://www.instagram.com/_beauty.forme/","https://m.place.naver.com/place/1250166004/home","https://blog.naver.com/dnltjs4gml","https://pf.kakao.com/_tZyib"]}
 </script>
 <style>
 /* ===== sample_base/base.css ===== */
@@ -150,6 +150,8 @@ body{ background:var(--cream); color:var(--body); font-family:var(--ko); font-si
 @media (min-width:600px){ .info > div{ grid-template-columns:8.6em minmax(0,1fr); gap:14px; } }
 .info dt{ font-size:.88rem; font-weight:600; color:var(--terra-d); }
 .info dd{ color:var(--ink); }
+.hours li{ display:grid; grid-template-columns:2em minmax(0,1fr); gap:10px; }
+.hours li + li{ margin-top:2px; }
 .visit .btns{ display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:10px; max-width:460px; margin-top:26px; }
 .visit .btns .btn.solid{ grid-column:1 / -1; }
 .mapframe{ width:100%; height:320px; border:0; border-radius:var(--r); background:var(--line); }
@@ -397,6 +399,15 @@ body{ background:var(--cream); color:var(--body); font-family:var(--ko); font-si
             <div><dt>주소</dt><dd>광주광역시 서구 <span class="nw">풍금로 18-1</span> <span class="nw">2층</span></dd></div>
             <div><dt>도보로 오실경우</dt><dd>마재우체국사거리에서 동부센트레빌 아파트 방향으로 올라오시면 좌측에 의정부 부대찌개 건물 2층에 <span class="nw">위치해 있습니다.</span></dd></div>
             <div><dt>버스로 오시는 경우</dt><dd>운리초교입구 버스정류장 하차 후 동부센트레빌 아파트 쪽으로 올라오시다보면 의정부 부대찌개 건물 2층에 <span class="nw">위치해 있습니다</span></dd></div>
+            <div><dt>영업시간</dt><dd><ul class="hours">
+              <li><span>월</span><span class="nw">10:00 - 21:00</span></li>
+              <li><span>화</span><span class="nw">10:00 - 21:00</span></li>
+              <li><span>수</span><span>정기휴무 <span class="nw">(매주 수요일)</span></span></li>
+              <li><span>목</span><span class="nw">10:00 - 21:00</span></li>
+              <li><span>금</span><span class="nw">10:00 - 21:00</span></li>
+              <li><span>토</span><span class="nw">09:00 - 18:00</span></li>
+              <li><span>일</span><span class="nw">09:00 - 12:00</span></li>
+            </ul></dd></div>
             <div><dt>전화</dt><dd><a class="nw" href="tel:050714726067">0507-1472-6067</a></dd></div>
           </dl>
           <div class="btns">
