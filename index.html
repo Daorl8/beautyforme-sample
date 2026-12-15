@@ -451,7 +451,7 @@ body{ background:var(--cream); color:var(--body); font-family:var(--ko); font-si
     if(!('IntersectionObserver' in window) || document.visibilityState==='hidden'){ items.forEach(show); return; }
     items.forEach(function(el){ if(el.getBoundingClientRect().top < window.innerHeight){ show(el); } });
   }, 1600);
-  setInterval(function(){ items.forEach(function(el){ if(!el.classList.contains('is-in') && el.getBoundingClientRect().top < window.innerHeight){ show(el); } }); }, 700); /* rAF가 멈춰도 지나친 요소 보정 */
+  var fix=setInterval(function(){ var left=0; items.forEach(function(el){ if(!el.classList.contains('is-in')){ if(el.getBoundingClientRect().top < window.innerHeight){ show(el); } else { left++; } } }); if(!left){ clearInterval(fix); } }, 700); /* rAF가 멈춰도 지나친 요소 보정 · 다 켜지면 멈춤(코드 검토 #1) */
   var tk=false;
   window.addEventListener('scroll',function(){ if(tk) return; tk=true; requestAnimationFrame(function(){ tk=false; items.forEach(function(el){ if(!el.classList.contains('is-in') && el.getBoundingClientRect().top < window.innerHeight){ show(el); } }); }); },{passive:true});
 
