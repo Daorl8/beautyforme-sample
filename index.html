@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<script>document.documentElement.className+=' js';</script>
+<title>포미뷰티 Beauty For Me | 광주 트러블관리 · 윤곽관리 · 등관리 전문 에스테틱</title>
+<meta name="description" content="광주 트러블관리 / 윤곽관리 / 등관리 전문 에스테틱, 포미뷰티입니다. 강요없는 1:1 퍼스널 피부관리 전문 · 광주 서구 풍금로 18-1 2층." />
+<link rel="canonical" href="https://beautyforme-sample.lgt3232.workers.dev/" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:title" content="포미뷰티 Beauty For Me" />
+<meta property="og:description" content="광주 트러블관리 / 윤곽관리 / 등관리 전문 에스테틱 · 강요없는 1:1 퍼스널 피부관리 전문" />
+<meta property="og:url" content="https://beautyforme-sample.lgt3232.workers.dev/" />
+<meta property="og:image" content="https://beautyforme-sample.lgt3232.workers.dev/og-bf.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="theme-color" content="#4A423D" />
+<link rel="icon" href="favicon-bf.png" type="image/png" />
+<link rel="apple-touch-icon" href="favicon-bf.png" />
+<link rel="preload" href="bf-pretendard.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="bf-cinzel.woff2" as="font" type="font/woff2" crossorigin />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BeautySalon","name":"포미뷰티","alternateName":"Beauty For Me","url":"https://beautyforme-sample.lgt3232.workers.dev/","image":"https://beautyforme-sample.lgt3232.workers.dev/og-bf.jpg","telephone":"+82-507-1472-6067","address":{"@type":"PostalAddress","streetAddress":"풍금로 18-1 2층","addressLocality":"서구","addressRegion":"광주","addressCountry":"KR"},"sameAs":["https://www.instagram.com/_beauty.forme/","https://m.place.naver.com/place/1250166004/home","https://blog.naver.com/dnltjs4gml","https://pf.kakao.com/_tZyib"]}
+</script>
+<style>
+/* ===== sample_base/base.css ===== */
+:root{
+  --head:73px;
+  --focus:#2E211B;
+}
+*,*::before,*::after{ box-sizing:border-box; }
+html{ -webkit-text-size-adjust:100%; text-size-adjust:100%; }
+body{ margin:0; -webkit-font-smoothing:antialiased; }
+img{ display:block; max-width:100%; height:auto; }
+a{ color:inherit; text-decoration:none; }
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote{ margin:0; }
+ul,ol{ padding:0; list-style:none; }
+body{ word-break:keep-all; overflow-wrap:break-word; }
+.nw{ white-space:nowrap; }
+:focus-visible{ outline:2px solid var(--focus); outline-offset:3px; }
+.skip{ position:absolute; left:-9999px; top:8px; z-index:300; padding:8px 12px; background:#111; color:#fff; }
+.skip:focus{ left:8px; }
+section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
+.js .reveal{ opacity:0; transform:translateY(16px); transition:opacity .8s ease, transform .8s ease; }
+.js .reveal.is-in{ opacity:1; transform:none; }
+@media (prefers-reduced-motion:reduce){ .js .reveal{ transform:none; transition:opacity .4s; } }
+@media print{ .js .reveal{ opacity:1; transform:none; transition:none; } }
+/* ===== /sample_base ===== */
+
+/* 포미뷰티 · 「Satin Review」(v0.2 · 다올 지정 참고 = 사장님 후기 카드 「REVEIW」) — 은회색 새틴 결 바탕 + 트라잔풍 대문자 세리프(Cinzel) + 가는 선 사이 작은 산세리프 줄 · 글자색 따뜻한 먹 #4A423D · 무채색(R=G=B) 바탕 · 모서리 2px */
+@font-face{ font-family:"BF Ko"; src:url("bf-pretendard.woff2") format("woff2"); font-weight:300 700; font-display:swap; }
+@font-face{ font-family:"BF Serif"; src:url("bf-cinzel.woff2") format("woff2"); font-weight:400 600; font-style:normal; font-display:swap; }
+@font-face{ font-family:"BF Sans"; src:url("bf-dmsans.woff2") format("woff2"); font-weight:400 600; font-style:normal; font-display:swap; }
+:root{
+  --cream:#EDEDED; --paper:#F7F7F7; --blush:#E4E4E4; --line:#DADADA; --line2:#B9B9B9;
+  --ink:#4A423D; --body:#4F4945; --mute:#68645F;
+  --terra:#4A423D; --terra-d:#4A423D; --on-terra:#F7F7F7; --terra-line:#B1B1B1;
+  --satin:radial-gradient(120% 90% at 72% 18%, #F9F9F9 0%, #EEEEEE 38%, #E3E3E3 70%, #DCDCDC 100%);
+  --dark:#3B3430; --dark-body:#E0DCD8; --dark-mute:#B9B2AC;
+  --ko:"BF Ko",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  --serif:"BF Serif","BF Ko",-apple-system,"Malgun Gothic",sans-serif;
+  --sans:"BF Sans","BF Ko",-apple-system,"Malgun Gothic",sans-serif;
+  --r:2px; --gut:clamp(20px,4.5vw,64px); --max:1200px;
+}
+body{ background:var(--cream); color:var(--body); font-family:var(--ko); font-size:16px; line-height:1.8; }
+.wrap{ max-width:var(--max); margin:0 auto; padding:0 var(--gut); }
+.label{ font-family:var(--sans); font-weight:500; font-size:.74rem; letter-spacing:.28em; text-transform:uppercase; color:var(--mute); }
+.sh{ margin-top:12px; color:var(--ink); }
+.sh .en{ display:block; font-family:var(--serif); font-weight:400; font-size:clamp(2.3rem,5vw,3.8rem); line-height:1.05; letter-spacing:.04em; }
+.sh .ko{ display:block; margin-top:16px; padding:10px 0; border-top:1px solid var(--line2); border-bottom:1px solid var(--line); font-weight:500; font-size:clamp(1rem,1.5vw,1.1rem); letter-spacing:.06em; color:var(--body); }
+.btn{ display:inline-flex; align-items:center; justify-content:center; min-height:50px; padding:0 22px; border:1px solid var(--ink); border-radius:var(--r); font-size:.95rem; font-weight:600; letter-spacing:.02em; color:var(--ink); background:transparent; white-space:nowrap; transition:background .2s, color .2s; }
+.btn.solid{ background:var(--terra); border-color:var(--terra); color:var(--on-terra); }
+@media (hover:hover){ .btn:hover{ background:var(--ink); border-color:var(--ink); color:var(--paper); } .btn.solid:hover{ background:#2E2925; border-color:#2E2925; color:var(--on-terra); } }
+.btns{ display:flex; flex-wrap:wrap; gap:12px; }
+
+/* 헤더 */
+.site-head{ position:sticky; top:0; z-index:50; background:var(--paper); border-bottom:1px solid var(--line); }
+.site-head .bar{ display:flex; align-items:center; gap:24px; max-width:var(--max); margin:0 auto; padding:0 var(--gut); min-height:72px; }
+.logo{ flex:none; display:flex; align-items:baseline; gap:10px; color:var(--ink); }
+.logo .wm{ font-family:var(--serif); font-weight:500; font-size:1.3rem; line-height:1; letter-spacing:.12em; white-space:nowrap; }
+.logo .kn{ font-size:.82rem; font-weight:600; letter-spacing:.14em; color:var(--mute); white-space:nowrap; }
+.nav{ display:flex; gap:clamp(16px,2.2vw,30px); margin-left:auto; }
+.nav a{ font-size:.92rem; font-weight:500; color:var(--ink); white-space:nowrap; }
+@media (hover:hover){ .nav a:hover{ color:var(--terra-d); } }
+.site-head .cta{ min-height:42px; padding:0 18px; font-size:.9rem; }
+.snav{ display:none; }
+
+/* 히어로 — 글자판 | 테라코타 판 */
+.hero{ display:grid; grid-template-columns:minmax(0,1fr); background:var(--cream); }
+.hero .txt{ padding:clamp(36px,6vw,96px) var(--gut) clamp(40px,6vw,96px); }
+.hero .kicker{ font-size:.92rem; font-weight:500; letter-spacing:.04em; color:var(--mute); }
+.hero h1{ margin-top:14px; font-weight:400; color:var(--ink); }
+.hero h1 .en{ display:block; font-family:var(--serif); font-weight:400; font-size:clamp(3.2rem,10vw,7.2rem); line-height:1; letter-spacing:.06em; white-space:nowrap; overflow-wrap:normal; }
+.hero h1 .ko{ display:block; margin-top:16px; padding:10px 0; border-top:1px solid var(--line2); border-bottom:1px solid var(--line); max-width:22em; font-size:clamp(1rem,1.6vw,1.15rem); font-weight:500; letter-spacing:.3em; }
+.hero .lead{ margin-top:clamp(22px,3vw,34px); font-size:clamp(1.15rem,2vw,1.45rem); font-weight:500; line-height:1.55; color:var(--ink); }
+.hero .sub{ margin-top:8px; font-size:1rem; color:var(--body); }
+.hero .btns{ margin-top:28px; }
+.hero .panel{ position:relative; display:flex; flex-direction:column; align-items:center; justify-content:center; min-height:220px; padding:clamp(32px,5vw,64px) var(--gut); background:var(--satin); color:var(--ink); text-align:center; overflow:hidden; }
+.hero .panel::before{ content:""; position:absolute; inset:0; background:linear-gradient(115deg, rgba(255,255,255,0) 30%, rgba(255,255,255,.55) 46%, rgba(255,255,255,0) 62%); pointer-events:none; } /* 새틴 결 하이라이트 */
+.hero .panel .big{ position:relative; font-family:var(--serif); font-weight:400; font-size:clamp(1.6rem,7.2vw,2.6rem); line-height:1.1; letter-spacing:.06em; color:var(--ink); white-space:nowrap; }
+.hero .panel p{ position:relative; margin-top:18px; padding:9px 1.6em; border-top:1px solid var(--line2); border-bottom:1px solid var(--line); font-family:var(--ko); font-weight:500; font-size:clamp(.95rem,1.4vw,1.05rem); letter-spacing:.04em; color:var(--mute); }
+
+/* 소개 */
+.about{ padding:clamp(88px,11vw,150px) 0; background:var(--paper); }
+.about .grid{ display:grid; grid-template-columns:minmax(0,1fr); gap:clamp(36px,5vw,80px); }
+.about .ph img{ width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:var(--r); }
+.about .txt > p:not([class]){ margin-top:22px; font-size:clamp(1.1rem,1.8vw,1.3rem); font-weight:500; line-height:1.6; color:var(--ink); }
+.about .txt > p.more{ margin-top:12px; font-size:1.02rem; font-weight:400; color:var(--body); }
+.quote{ margin-top:clamp(28px,3vw,40px); padding:22px 24px; background:var(--satin); border-top:1px solid var(--line2); border-bottom:1px solid var(--line2); font-size:1.02rem; color:var(--ink); }
+.steps{ display:grid; grid-template-columns:minmax(0,1fr); margin-top:24px; border-top:1px solid var(--line2); }
+.steps li{ display:grid; grid-template-columns:2.4em minmax(0,1fr); gap:12px; padding:14px 0; border-bottom:1px solid var(--line); font-weight:600; color:var(--ink); }
+.steps .n{ font-family:var(--serif); font-weight:400; font-size:1.05rem; color:var(--mute); }
+
+/* 전문 관리 */
+.care{ padding:clamp(88px,11vw,140px) 0; background:var(--cream); }
+.care .grid{ display:grid; grid-template-columns:minmax(0,1fr); gap:clamp(36px,5vw,72px); margin-top:clamp(32px,4vw,52px); }
+.three li{ display:grid; grid-template-columns:2.2em minmax(0,1fr); gap:16px; padding:clamp(22px,3vw,32px) 0; border-bottom:1px solid var(--line2); }
+.three li:first-child{ border-top:1px solid var(--ink); }
+.three .n{ font-family:var(--serif); font-weight:400; font-size:clamp(2rem,3.6vw,2.6rem); line-height:1; color:var(--ink); }
+.three h3{ font-size:clamp(1.2rem,2vw,1.45rem); font-weight:600; color:var(--ink); }
+.three p{ margin-top:6px; font-size:1rem; color:var(--body); }
+.care .ph img{ width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:var(--r); }
+.care .wed{ margin-top:clamp(28px,3vw,40px); padding:20px 22px; background:var(--paper); border:1px solid var(--line); border-radius:var(--r); font-size:1rem; color:var(--ink); }
+
+/* 가격 */
+.price{ padding:clamp(88px,11vw,140px) 0; background:var(--paper); }
+.price .lead2{ margin-top:16px; font-size:clamp(1.05rem,1.7vw,1.2rem); font-weight:500; color:var(--ink); }
+.menu{ display:grid; grid-template-columns:minmax(0,1fr); gap:clamp(32px,4vw,56px); margin-top:clamp(32px,4vw,52px); }
+.menu h3{ padding-bottom:10px; border-bottom:1px solid var(--ink); font-size:1.05rem; font-weight:600; letter-spacing:.04em; color:var(--ink); }
+.menu li{ display:grid; grid-template-columns:minmax(0,1fr) auto; gap:14px; align-items:baseline; padding:13px 0; border-bottom:1px solid var(--line); }
+.menu .k{ font-size:1rem; color:var(--ink); }
+.menu .v{ font-size:.96rem; font-weight:600; color:var(--ink); text-align:right; font-variant-numeric:tabular-nums; }
+.menu .v.var{ font-weight:400; color:var(--mute); }
+.menu .first .k small{ display:block; margin-top:2px; font-size:.88rem; color:var(--mute); }
+.notes{ margin-top:clamp(28px,3vw,40px); padding-top:18px; border-top:1px solid var(--line2); }
+.notes p{ font-size:.96rem; color:var(--body); }
+.notes p + p{ margin-top:4px; }
+
+/* 맺음 띠 */
+.closing{ position:relative; padding:clamp(72px,9vw,120px) 0; background:var(--satin); color:var(--ink); text-align:center; }
+.closing .en{ display:block; font-family:var(--serif); font-weight:400; font-size:clamp(1.6rem,7.4vw,4rem); line-height:1.05; letter-spacing:.06em; white-space:nowrap; }
+.closing p{ display:inline-block; margin-top:20px; padding:10px 1.4em; border-top:1px solid var(--line2); border-bottom:1px solid var(--line); font-size:clamp(1.05rem,1.8vw,1.35rem); font-weight:500; line-height:1.55; }
+.closing small{ display:block; margin-top:12px; font-size:1rem; font-weight:500; color:var(--body); }
+
+/* 오시는 길 */
+.visit{ padding:clamp(88px,11vw,140px) 0; background:var(--cream); }
+.visit .grid{ display:grid; grid-template-columns:minmax(0,1fr); gap:clamp(36px,5vw,64px); margin-top:clamp(32px,4vw,52px); }
+.info{ border-top:1px solid var(--ink); }
+.info > div{ display:grid; grid-template-columns:minmax(0,1fr); gap:4px; padding:15px 0; border-bottom:1px solid var(--line2); }
+@media (min-width:600px){ .info > div{ grid-template-columns:8.6em minmax(0,1fr); gap:14px; } }
+.info dt{ font-size:.88rem; font-weight:600; color:var(--terra-d); }
+.info dd{ color:var(--ink); }
+.visit .btns{ display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:10px; max-width:460px; margin-top:26px; }
+.visit .btns .btn.solid{ grid-column:1 / -1; }
+.mapframe{ width:100%; height:320px; border:0; border-radius:var(--r); background:var(--line); }
+
+/* 푸터 */
+.site-foot{ padding:56px 0 64px; background:var(--dark); color:var(--dark-body); font-size:.88rem; --focus:var(--paper); }
+.site-foot :focus-visible{ outline-color:var(--paper); }
+.site-foot .logo{ color:var(--paper); }
+.site-foot .logo .kn{ color:var(--dark-mute); }
+.site-foot .row{ margin-top:20px; }
+.site-foot p + p{ margin-top:4px; }
+.site-foot a{ color:var(--paper); }
+.site-foot .copy{ margin-top:24px; font-family:var(--sans); font-size:.72rem; letter-spacing:.2em; color:var(--dark-mute); }
+
+/* 모바일 하단 바 */
+.quick{ position:fixed; left:0; right:0; bottom:0; z-index:60; display:grid; grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr); background:var(--paper); border-top:1px solid var(--line2); padding-bottom:env(safe-area-inset-bottom); }
+.quick a{ display:flex; align-items:center; justify-content:center; min-height:56px; font-size:.92rem; font-weight:600; color:var(--ink); white-space:nowrap; }
+.quick a + a{ border-left:1px solid var(--line2); }
+.quick a.main{ background:var(--terra); color:var(--on-terra); --focus:var(--ink); }
+
+@media (min-width:768px){
+  .menu{ grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:clamp(32px,5vw,72px); }
+  .menu .first{ grid-column:1 / -1; }
+}
+@media (min-width:900px){
+  .quick{ display:none; }
+  .hero{ grid-template-columns:minmax(0,7fr) minmax(0,5fr); min-height:min(calc(100svh - var(--head)), 860px); }
+  .hero .txt{ display:flex; flex-direction:column; justify-content:center; padding-left:max(var(--gut), calc((100vw - var(--max)) / 2 + var(--gut))); }
+  .hero .panel{ min-height:0; }
+  .hero .panel .big{ font-size:clamp(1.9rem,3.3vw,3rem); }
+  .about .grid{ grid-template-columns:minmax(0,5fr) minmax(0,6fr); align-items:center; }
+  .care .grid{ grid-template-columns:minmax(0,7fr) minmax(0,4fr); align-items:start; }
+  .visit .grid{ grid-template-columns:minmax(0,6fr) minmax(0,5fr); align-items:start; }
+  .mapframe{ height:100%; min-height:420px; }
+}
+@media (min-width:900px) and (max-width:1199.98px){
+  .hero .btns{ gap:8px; }
+  .hero .btn{ padding:0 14px; font-size:.9rem; }
+}
+@media (max-width:899.98px){
+  :root{ --head:103px; }
+  .site-head .bar{ min-height:60px; gap:12px; }
+  .logo .wm{ font-size:1.5rem; }
+  .nav{ display:none; }
+  .site-head .cta{ margin-left:auto; min-height:38px; padding:0 14px; font-size:.86rem; }
+  .snav{ display:flex; gap:22px; padding:0 var(--gut); height:42px; align-items:center; overflow-x:auto; border-top:1px solid var(--line); scrollbar-width:none; }
+  .snav::-webkit-scrollbar{ display:none; }
+  .snav a{ flex:none; font-size:.88rem; font-weight:500; color:var(--ink); white-space:nowrap; }
+  .site-foot{ padding-bottom:calc(64px + 56px); }
+  .hero .txt{ padding-top:24px; padding-bottom:36px; }
+  .hero .panel{ min-height:150px; }
+  .care .ph{ max-width:420px; }
+}
+@media (max-width:899.98px) and (max-height:700px){
+  .hero .kicker{ display:none; }
+  .hero h1{ margin-top:0; }
+  .hero h1 .en{ font-size:clamp(3.4rem,15vw,5rem); }
+  .hero .lead{ margin-top:16px; font-size:1.08rem; }
+  .hero .btns{ margin-top:18px; }
+}
+@media (max-width:899.98px) and (max-height:600px){
+  .hero .sub{ display:none; }
+}
+@media (max-width:439.98px){
+  .hero .btns{ display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:10px; }
+  .hero .btns .btn.solid{ grid-column:1 / -1; }
+  .hero .btns .btn, .visit .btns .btn{ padding:0 10px; }
+}
+@media (min-width:480px) and (max-height:500px){
+  .snav{ display:none; }
+  :root{ --head:61px; }
+  .hero .txt{ padding-top:12px; padding-bottom:20px; }
+  .hero .kicker{ display:none; }
+  .hero h1{ margin-top:0; }
+  .hero h1 .en{ font-size:20svh; }
+  .hero h1 .ko{ margin-top:6px; }
+  .hero .lead{ margin-top:10px; font-size:1.05rem; }
+  .hero .sub{ display:none; }
+  .hero .btns{ margin-top:12px; }
+  .hero .btn{ min-height:44px; }
+}
+@media (max-width:379.98px){
+  .logo .kn{ display:none; }
+  .snav{ gap:14px; padding:0 16px; }
+  .snav a{ font-size:.84rem; }
+}
+@media print{ .quick, .site-head{ display:none; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-head">
+  <div class="bar">
+    <a class="logo" href="#top" aria-label="FOR ME 포미뷰티"><span class="wm" lang="en">FOR ME</span><span class="kn">포미뷰티</span></a>
+    <nav class="nav" aria-label="섹션">
+      <a href="#about">소개</a>
+      <a href="#care">전문 관리</a>
+      <a href="#price">가격</a>
+      <a href="#visit">오시는 길</a>
+    </nav>
+    <a class="btn solid cta" href="https://m.booking.naver.com/booking/5/bizes/609137" target="_blank" rel="noopener">네이버 예약</a>
+  </div>
+  <nav class="snav" aria-label="섹션">
+    <a href="#about">소개</a>
+    <a href="#care">전문 관리</a>
+    <a href="#price">가격</a>
+    <a href="#visit">오시는 길</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-h">
+    <div class="txt">
+      <p class="kicker">아름다운 나를위한 공간 <span class="nw" lang="en">'Beauty For Me'</span></p>
+      <h1 id="hero-h"><span class="en" lang="en">FOR ME</span> <span class="ko">포미뷰티</span></h1>
+      <p class="lead">광주 트러블관리 / 윤곽관리 / 등관리 전문 에스테틱, <span class="nw">포미뷰티입니다</span></p>
+      <p class="sub">강요없는 <span class="nw"><span lang="en">1:1</span> 퍼스널</span> <span class="nw">피부관리 전문</span></p>
+      <div class="btns">
+        <a class="btn solid" href="https://m.booking.naver.com/booking/5/bizes/609137" target="_blank" rel="noopener">네이버 예약</a>
+        <a class="btn" href="https://pf.kakao.com/_tZyib" target="_blank" rel="noopener">카카오톡 문의</a>
+        <a class="btn" href="tel:050714726067">전화</a>
+      </div>
+    </div>
+    <div class="panel" aria-hidden="true">
+      <span class="big" lang="en">BEAUTY FOR ME</span>
+      <p><span class="nw">'나를 위한 아름다움'</span></p>
+    </div>
+  </section>
+
+  <section class="about" id="about" aria-labelledby="about-h">
+    <div class="wrap">
+      <div class="grid">
+        <figure class="ph reveal"><img src="bf-neck.webp" alt="목선을 손으로 감싼 뒷모습" width="730" height="810" loading="lazy" decoding="async" /></figure>
+        <div class="txt reveal">
+          <p class="label" lang="en">About</p>
+          <h2 class="sh" id="about-h"><span class="en" lang="en">Consultation</span><span class="ko">포미뷰티의 상담</span></h2>
+          <p>반복되는 여드름과 피부트러블부터 얼굴 윤곽, 등순환 및 근막 <span class="nw">바디관리까지.</span></p>
+          <p class="more">고객마다 다른 피부와 바디 상태를 세심하게 살펴보고 필요한 관리방향을 함께 <span class="nw">찾아갑니다.</span></p>
+          <p class="quote">특히 최소 40분 이상의 상담을 통해 피부 상태와 생활 습관을 확인하고, 관리이후에도 중간점검과 홈케어 피드백을 <span class="nw">이어가고있습니다 :)</span></p>
+          <ol class="steps">
+            <li><span class="n" lang="en">01</span><span>상담</span></li>
+            <li><span class="n" lang="en">02</span><span>1:1 맞춤관리</span></li>
+            <li><span class="n" lang="en">03</span><span>중간점검 · <span class="nw">홈케어 피드백</span></span></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="care" id="care" aria-labelledby="care-h">
+    <div class="wrap">
+      <div class="reveal">
+        <p class="label" lang="en">Care</p>
+        <h2 class="sh" id="care-h"><span class="en" lang="en">Three Cares</span><span class="ko">포미뷰티의 3가지 전문 관리</span></h2>
+      </div>
+      <div class="grid">
+        <div class="reveal">
+          <ol class="three">
+            <li><span class="n" lang="en">1</span><div><h3>트러블관리</h3><p>여드름, 좁쌀, 민감피부 <span class="nw">맞춤 케어</span></p></div></li>
+            <li><span class="n" lang="en">2</span><div><h3>윤곽관리</h3><p>얼굴 라인, 목선, 승모근 및 <span class="nw">어깨 관리</span></p></div></li>
+            <li><span class="n" lang="en">3</span><div><h3>등관리</h3><p>등순환, 근막테라피, <span class="nw">등컨디션 관리</span></p></div></li>
+          </ol>
+          <p class="wed">웨딩을 앞둔 예비신부의 윤곽과 드레스라인 관리도 고객의 일정과 상태에 맞춰 <span class="nw">진행해드리고있어요 !</span></p>
+        </div>
+        <figure class="ph reveal"><img src="bf-skin.webp" alt="쇄골과 목선 클로즈업" width="480" height="600" loading="lazy" decoding="async" /></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="price" id="price" aria-labelledby="price-h">
+    <div class="wrap">
+      <div class="reveal">
+        <p class="label" lang="en">Price</p>
+        <h2 class="sh" id="price-h"><span class="en" lang="en">Care Menu</span><span class="ko">가격 안내</span></h2>
+        <p class="lead2">니즈에 따라 설계되는 <span class="nw">맞춤케어</span></p>
+      </div>
+      <div class="menu">
+        <div class="first reveal">
+          <h3>첫방문</h3>
+          <ul>
+            <li><span class="k">첫방문 1:1 맞춤 스타트 케어<small>피부타입 분석 + 방향성 컨설팅</small></span><span class="v var">변동</span></li>
+          </ul>
+        </div>
+        <div class="reveal">
+          <h3>물광 &amp; 피부개선 라인</h3>
+          <ul>
+            <li><span class="k">속건조 탈출 수분충전 케어</span><span class="v nw">70,000원</span></li>
+            <li><span class="k">모공결정돈+자연광채 케어</span><span class="v nw">90,000원</span></li>
+            <li><span class="k">무너진 피부장벽 복구케어</span><span class="v nw">90,000원</span></li>
+            <li><span class="k">누구보다 빛나는 물광케어</span><span class="v var">변동</span></li>
+          </ul>
+        </div>
+        <div class="reveal">
+          <h3>윤곽&amp;라인정리</h3>
+          <ul>
+            <li><span class="k">자연윤곽 라인정리</span><span class="v nw">110,000원</span></li>
+            <li><span class="k">칙칙함 탈출 + 탄력복구케어</span><span class="v nw">130,000원</span></li>
+            <li><span class="k">V라인 집중 <span class="nw">디자인 윤곽케어</span></span><span class="v nw">180,000원</span></li>
+          </ul>
+        </div>
+        <div class="reveal">
+          <h3>[포미뷰티]시그니처 문제성케어</h3>
+          <ul>
+            <li><span class="k">트러블 기본케어</span><span class="v nw">50,000원</span></li>
+            <li><span class="k">트러블 진정 &amp; 재생케어</span><span class="v nw">70,000원</span></li>
+            <li><span class="k">문제성피부 집중 맞춤케어</span><span class="v nw">90,000원</span></li>
+            <li><span class="k">[포미뷰티] 흔적 &amp; 재생케어</span><span class="v var">변동</span></li>
+            <li><span class="k">바디 트러블 &amp; 재생관리</span><span class="v var">변동</span></li>
+          </ul>
+        </div>
+        <div class="reveal">
+          <h3>전신&amp;바디 부분 릴렉싱 순환</h3>
+          <ul>
+            <li><span class="k">복부 순환관리</span><span class="v nw">60,000원</span></li>
+            <li><span class="k">등 순환관리</span><span class="v nw">80,000원</span></li>
+            <li><span class="k">하체 순환관리</span><span class="v nw">90,000원</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="notes reveal">
+        <p>모든 가격은 회원가기준 입니다</p>
+        <p>상담 후 피부상태에 맞춰 진행되며 부담없이 필요한 관리만 <span class="nw">안내드립니다</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="closing" aria-label="포미뷰티 맺음">
+    <div class="wrap reveal">
+      <span class="en" lang="en">BEAUTY FOR ME</span>
+      <p>한 번의 관리보다 꾸준한 변화과정을 중요하게 <span class="nw">생각하는 곳</span></p>
+      <small>광주 서구 풍암동 <span class="nw">포미뷰티입니다^^</span></small>
+    </div>
+  </section>
+
+  <section class="visit" id="visit" aria-labelledby="visit-h">
+    <div class="wrap">
+      <div class="reveal">
+        <p class="label" lang="en">Visit</p>
+        <h2 class="sh" id="visit-h"><span class="en" lang="en">Visit</span><span class="ko">오시는 길</span></h2>
+      </div>
+      <div class="grid">
+        <div class="reveal">
+          <dl class="info">
+            <div><dt>주소</dt><dd>전남광주 서구 <span class="nw">풍금로 18-1</span> <span class="nw">2층</span></dd></div>
+            <div><dt>도보로 오실경우</dt><dd>마재우체국사거리에서 동부센트레빌 아파트 방향으로 올라오시면 좌측에 의정부 부대찌개 건물 2층에 <span class="nw">위치해 있습니다.</span></dd></div>
+            <div><dt>버스로 오시는 경우</dt><dd>운리초교입구 버스정류장 하차 후 동부센트레빌 아파트 쪽으로 올라오시다보면 의정부 부대찌개 건물 2층에 <span class="nw">위치해 있습니다</span></dd></div>
+            <div><dt>전화</dt><dd><a class="nw" href="tel:050714726067">0507-1472-6067</a></dd></div>
+          </dl>
+          <div class="btns">
+            <a class="btn solid" href="https://m.booking.naver.com/booking/5/bizes/609137" target="_blank" rel="noopener">네이버 예약</a>
+            <a class="btn" href="https://pf.kakao.com/_tZyib" target="_blank" rel="noopener">카카오톡 문의</a>
+            <a class="btn" href="https://talk.naver.com/w4m8vs" target="_blank" rel="noopener">네이버 톡톡</a>
+          </div>
+        </div>
+        <iframe class="mapframe reveal" title="포미뷰티 위치 지도" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=%EA%B4%91%EC%A3%BC%20%EC%84%9C%EA%B5%AC%20%ED%92%8D%EA%B8%88%EB%A1%9C%2018-1&amp;z=17&amp;output=embed"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="FOR ME 포미뷰티"><span class="wm" lang="en">FOR ME</span><span class="kn">포미뷰티</span></a>
+    <div class="row">
+      <p>포미뷰티 · 전남광주 서구 <span class="nw">풍금로 18-1</span> <span class="nw">2층</span></p>
+      <p><a class="nw" href="tel:050714726067">0507-1472-6067</a> · <a class="nw" href="https://www.instagram.com/_beauty.forme/" target="_blank" rel="noopener" lang="en">@_beauty.forme</a> <span class="nw">· <a href="https://blog.naver.com/dnltjs4gml" target="_blank" rel="noopener">블로그</a></span></p>
+    </div>
+    <p class="copy" lang="en">© Beauty For Me</p>
+  </div>
+</footer>
+
+<nav class="quick" aria-label="빠른 연락">
+  <a class="main" href="https://m.booking.naver.com/booking/5/bizes/609137" target="_blank" rel="noopener">네이버 예약</a>
+  <a href="https://pf.kakao.com/_tZyib" target="_blank" rel="noopener">카카오톡</a>
+  <a href="tel:050714726067">전화</a>
+</nav>
+
+<script>
+(function(){
+  var items=[].slice.call(document.querySelectorAll('.reveal'));
+  var show=function(el){ el.classList.add('is-in'); };
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ show(e.target); io.unobserve(e.target); } }); }, {threshold:.02});
+    items.forEach(function(el){ io.observe(el); });
+  } else { items.forEach(show); }
+  setTimeout(function(){
+    if(!('IntersectionObserver' in window) || document.visibilityState==='hidden'){ items.forEach(show); return; }
+    items.forEach(function(el){ if(el.getBoundingClientRect().top < window.innerHeight){ show(el); } });
+  }, 1600);
+  setInterval(function(){ items.forEach(function(el){ if(!el.classList.contains('is-in') && el.getBoundingClientRect().top < window.innerHeight){ show(el); } }); }, 700); /* rAF가 멈춰도 지나친 요소 보정 */
+  var tk=false;
+  window.addEventListener('scroll',function(){ if(tk) return; tk=true; requestAnimationFrame(function(){ tk=false; items.forEach(function(el){ if(!el.classList.contains('is-in') && el.getBoundingClientRect().top < window.innerHeight){ show(el); } }); }); },{passive:true});
+
+  var HEAD_SEL='.site-head';
+  document.addEventListener('click',function(e){
+    var a=e.target.closest ? e.target.closest('a[href^="#"]') : null; if(!a) return;
+    var id=a.getAttribute('href'); if(id.length<2) return;
+    var el=document.querySelector(id); if(!el) return;
+    e.preventDefault();
+    var head=document.querySelector(HEAD_SEL); var off=(head ? head.getBoundingClientRect().height : 0)+10;
+    var y0=window.pageYOffset, y1=(id==='#top') ? 0 : Math.max(0, el.getBoundingClientRect().top+y0-off);
+    var dur=650, s0=null, done=false;
+    function ease(p){ return p<.5 ? 4*p*p*p : 1-Math.pow(-2*p+2,3)/2; }
+    function stop(){ done=true; window.removeEventListener('wheel',stop); window.removeEventListener('touchstart',stop); }
+    function finish(){ stop(); if(id!=='#top'){ if(!el.hasAttribute('tabindex')){ el.setAttribute('tabindex','-1'); } el.focus({preventScroll:true}); } }
+    window.addEventListener('wheel',stop,{passive:true}); window.addEventListener('touchstart',stop,{passive:true});
+    function step(ts){ if(done) return; if(s0===null) s0=ts; var p=Math.min((ts-s0)/dur,1); window.scrollTo(0, y0+(y1-y0)*ease(p)); if(p<1){ requestAnimationFrame(step); } else { finish(); } }
+    requestAnimationFrame(step);
+    setTimeout(function(){ if(!done){ window.scrollTo(0,y1); finish(); } }, dur+300);
+    if(history.pushState){ history.pushState(null,'',id); }
+  });
+})();
+</script>
+</body>
+</html>
