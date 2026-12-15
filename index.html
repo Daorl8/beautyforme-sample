@@ -66,7 +66,7 @@ body{ background:var(--cream); color:var(--body); font-family:var(--ko); font-si
 .wrap{ max-width:var(--max); margin:0 auto; padding:0 var(--gut); }
 .label{ font-family:var(--sans); font-weight:500; font-size:.74rem; letter-spacing:.28em; text-transform:uppercase; color:var(--mute); }
 .sh{ margin-top:12px; color:var(--ink); }
-.sh .en{ display:block; font-family:var(--serif); font-weight:400; font-size:clamp(2.3rem,5vw,3.8rem); line-height:1.05; letter-spacing:.04em; }
+.sh .en{ display:block; font-family:var(--serif); font-weight:400; font-size:clamp(1.9rem,5vw,3.8rem); line-height:1.05; letter-spacing:.04em; overflow-wrap:normal; } /* 영문 한 단어 제목 단어 중간 쪼개짐 방지(화면 검토 #1) */
 .sh .ko{ display:block; margin-top:16px; padding:10px 0; border-top:1px solid var(--line2); border-bottom:1px solid var(--line); font-weight:500; font-size:clamp(1rem,1.5vw,1.1rem); letter-spacing:.06em; color:var(--body); }
 .btn{ display:inline-flex; align-items:center; justify-content:center; min-height:50px; padding:0 22px; border:1px solid var(--ink); border-radius:var(--r); font-size:.95rem; font-weight:600; letter-spacing:.02em; color:var(--ink); background:transparent; white-space:nowrap; transition:background .2s, color .2s; }
 .btn.solid{ background:var(--terra); border-color:var(--terra); color:var(--on-terra); }
@@ -202,6 +202,7 @@ body{ background:var(--cream); color:var(--body); font-family:var(--ko); font-si
   .hero .txt{ padding-top:24px; padding-bottom:36px; }
   .hero .panel{ min-height:150px; }
   .care .ph{ max-width:420px; }
+  .about .ph{ max-width:420px; } /* 768–899 사진 과대(화면 검토 #4) */
 }
 @media (max-width:899.98px) and (max-height:700px){
   .hero .kicker{ display:none; }
@@ -393,7 +394,7 @@ body{ background:var(--cream); color:var(--body); font-family:var(--ko); font-si
       <div class="grid">
         <div class="reveal">
           <dl class="info">
-            <div><dt>주소</dt><dd>전남광주 서구 <span class="nw">풍금로 18-1</span> <span class="nw">2층</span></dd></div>
+            <div><dt>주소</dt><dd>광주광역시 서구 <span class="nw">풍금로 18-1</span> <span class="nw">2층</span></dd></div>
             <div><dt>도보로 오실경우</dt><dd>마재우체국사거리에서 동부센트레빌 아파트 방향으로 올라오시면 좌측에 의정부 부대찌개 건물 2층에 <span class="nw">위치해 있습니다.</span></dd></div>
             <div><dt>버스로 오시는 경우</dt><dd>운리초교입구 버스정류장 하차 후 동부센트레빌 아파트 쪽으로 올라오시다보면 의정부 부대찌개 건물 2층에 <span class="nw">위치해 있습니다</span></dd></div>
             <div><dt>전화</dt><dd><a class="nw" href="tel:050714726067">0507-1472-6067</a></dd></div>
@@ -414,7 +415,7 @@ body{ background:var(--cream); color:var(--body); font-family:var(--ko); font-si
   <div class="wrap">
     <a class="logo" href="#top" aria-label="FOR ME 포미뷰티"><span class="wm" lang="en">FOR ME</span><span class="kn">포미뷰티</span></a>
     <div class="row">
-      <p>포미뷰티 · 전남광주 서구 <span class="nw">풍금로 18-1</span> <span class="nw">2층</span></p>
+      <p>포미뷰티 · 광주광역시 서구 <span class="nw">풍금로 18-1</span> <span class="nw">2층</span></p>
       <p><a class="nw" href="tel:050714726067">0507-1472-6067</a> · <a class="nw" href="https://www.instagram.com/_beauty.forme/" target="_blank" rel="noopener" lang="en">@_beauty.forme</a> <span class="nw">· <a href="https://blog.naver.com/dnltjs4gml" target="_blank" rel="noopener">블로그</a></span></p>
     </div>
     <p class="copy" lang="en">© Beauty For Me</p>
